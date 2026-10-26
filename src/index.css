@@ -1,0 +1,128 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+:root {
+  --bg-color: #0f1712;
+  --primary-color: #3f9c66;
+  --income-color: #5fcf8c;
+  --expense-color: #ff8a6b;
+  --unpaid-color: #ffbb73;
+  --label-text-color: #e2e8f0;
+  --placeholder-color: ;
+  --white-color: #ffffff;
+  --brand-color: #ff9d3d;
+  --border-color: #2a3a2f;
+  --input-bg: #18241c;
+  --font: "Inter", system-ui, sans-serif;
+  --space: 16px;
+  --radius: 12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  line-height: 1.45;
+  background-color: var(--bg-color);
+  font-family: var(--font);
+  color: var(--label-text-color);
+}
+#App {
+  max-width: 480px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding-bottom: 100px;
+  position: relative;
+}
+
+.app__brand {
+  text-transform: uppercase;
+  width: 100%;
+  color: var(--brand-color);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.app__main,
+.form,
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space);
+}
+
+.app__main {
+  padding: 8px var(--space) 24px;
+}
+
+.field {
+  gap: 6px;
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.field__label {
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.input {
+  min-height: 52px;
+  border-radius: var(--radius);
+  border: 2px solid var(--border-color);
+  background-color: var(--input-bg);
+  color: var(--label-text-color);
+  padding: 0 14px;
+}
+.input--amount {
+  text-align: right;
+  min-height: 80px;
+  font-size: 40px;
+  font-weight: 800;
+}
+
+textarea.input {
+  min-height: 88px;
+  padding: 12px 14px;
+}
+.btn {
+  min-height: 60px;
+  font-size: 20px;
+  color: inherit;
+  border-radius: var(--radius);
+  cursor: pointer;
+  padding: 0 20px;
+  font-weight: 700;
+}
+.btn--primary {
+  background-color: var(--primary-color);
+  outline: none;
+  border: none;
+}
+
+.btn--add {
+  background-color: var(--input-bg);
+  border: 2px dashed var(--border-color);
+  color: var(--white-color);
+}
+
+.owner-row {
+  grid-template-columns: minmax(0, 1fr) 96px 44px;
+  align-items: end;
+  gap: 8px;
+  display: grid;
+}
+
+.delete-owner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
